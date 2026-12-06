@@ -1,0 +1,6 @@
+{
+  "mirror": "ccdn",
+  "loader": "BepInEx",
+  "keepCleanGameDir": true,
+  "flatpakCompatible": true
+}

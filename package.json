@@ -1,0 +1,9 @@
+{
+  "name": "r2modman-profile-guard",
+  "version": "3.2.21",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit": "node --experimental-strip-types src/profile_guard.ts"
+  }
+}
